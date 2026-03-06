@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Comparator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <h1>Travel Comparator</h1>
+    <p class="subtitle">Compare up to 5 properties</p>
+
+    <div id="property-count">
+      <span id="count">0</span>/5 properties saved
+    </div>
+
+    <div id="property-list"></div>
+
+    <div class="actions">
+      <button id="btn-add" class="btn btn-primary">+ Add This Property</button>
+      <button id="btn-compare" class="btn btn-accent" disabled>Compare Properties</button>
+      <button id="btn-clear" class="btn btn-danger">Clear All</button>
+    </div>
+
+    <div id="status-msg" class="status hidden"></div>
+
+    <div class="supported-sites">
+      <p>Supported sites:</p>
+      <span>Booking.com</span>
+      <span>Hotels.com</span>
+      <span>Airbnb</span>
+      <span>Expedia</span>
+      <span>VRBO</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Travel Property Comparator",
+  "version": "1.0.0",
+  "description": "Compare up to 5 travel properties side-by-side with highlighted differences in prices, fees, and amenities.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.booking.com/*",
+        "*://*.hotels.com/*",
+        "*://*.airbnb.com/*",
+        "*://*.expedia.com/*",
+        "*://*.vrbo.com/*"
+      ],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
